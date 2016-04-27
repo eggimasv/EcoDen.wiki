@@ -8,7 +8,7 @@ This short manual helps you to install and run EcoDen with ArcGIS.
 (e.g pythonScriptPath = "Q://yourLocalPath/../../FolderWithPythonScripts/")
 
 # Step 2: arcpy library
-Make sure you have installed the arcpy library from ESRI (e.g. by installing ArcGIS). You may need to run the EcoDen.py within arcgis in order to make sure all path are correctly set.
+Make sure you have installed the arcpy library from ESRI (e.g. by installing ArcGIS). You may need to run the EcoDen.py within arcgis in order to make sure all libraries are correctly loaded.
  
 # Step 3: Prepare GIS Data
 Before running EcoDen you need to calculate the distance weighting factor of a given street network. You read out your street network with the file "street_calibration.py" into the correct format. An example dataset is provided where all needed table attributes are provided:
