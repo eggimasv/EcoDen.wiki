@@ -1,1 +1,22 @@
-Welcome to the EcoDen wiki! This wiki explains you how to use the model developped by Eggimann et al. (2015). The more the merrier......
+This short manual helps you to install and run EcoDen with ArcGIS.
+
+**System Requirements:** You need to have installed Python 2.7 and a running arcpy library from ArcGIS. EcoDen was developped for Python Version 2.7 and ArcGIS 10.2. In case later versions are used, adaptations might be necessary.
+
+# Step 1: Download all Files 
+- Download all python files and the ArcToolbox from: https://github.com/eggimasv/SNIP  
+- Store all files in a local folder and change the paths in the EcoDen.py file accordingly.
+(e.g pythonScriptPath = "Q://yourLocalPath/../../FolderWithPythonScripts/")
+
+# Step 2: Make sure you have installed the arcpy library from ESRI (e.g. by installing ArcGIS) 
+ 
+# Step 3: Prepare GIS Data
+Before running EcoDen you need to calculate the distance weighting factor of a given street network. You read out your street network with the file "street_calibration.py" into the correct format. An example dataset is provided where all needed table attributes are provided:
+
+**Street Network (Single Part Line Shape)**
+* LENGTH (Length of the line segment)
+* START_X (X coordinate of line segment start.)
+* END_X (X coordinate of line segment end)
+* START_Y (Y coordinate of line segment start)
+* END_Y (Y coordinate of line segment end)
+	
+The coordinates of the segment points can e.g. be found with the “split Line at vertices” tool in ArcGIS. We recommend to generalize the street network to reduce the number of nodes.
