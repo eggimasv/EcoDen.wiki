@@ -1,6 +1,6 @@
 This short manual helps you to install and run EcoDen with ArcGIS.
 
-**System Requirements:** You need to have installed Python 2.7 and a running arcpy library from ArcGIS. EcoDen was developped for Python Version 2.7 and ArcGIS 10.2. In case later versions are used, adaptations might be necessary.
+**System Requirements:** You need to have installed Python 2.7 and a running arcpy library from ArcGIS. EcoDen was developped for Python Version 2.7 and ArcGIS 10.2. In case later versions are used, adaptations might be necessary. Everything was developped with Swiss metric coordinates. Adaptations need to be made for other metric or non-metric coordinate systems.
 
 # Step 1: Download all Files 
 - Download all python files and the ArcToolbox from: https://github.com/eggimasv/SNIP  
@@ -23,3 +23,6 @@ An example dataset is provided where all needed table attributes are given:
 * END_Y (Y coordinate of line segment end)
 	
 The coordinates of the segment points can e.g. be found with the “split Line at vertices” tool in ArcGIS. We recommend to generalize the street network to reduce the number of nodes.
+
+# Step 4: Set up model and parameters
+You need to decide how the model should be run and which costs should be calculated (evacuation, service, repair). You can further decide between switching on and off the sensitivity analysis.
